@@ -1,0 +1,126 @@
+name = "AnimeBytes"
+updated = 2026-01-01
+routes_updated = 2026-01-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 25
+ratio = 0.7
+uploads = 10
+age_days = 14
+
+[[class]]
+name = "Torrent Master"
+upload_gib = 500
+ratio = 0.9
+uploads = 100
+age_days = 90
+
+[[class]]
+name = "Legend"
+upload_gib = 1024
+ratio = 1.0
+uploads = 500
+age_days = 180
+
+[[route]]
+to = "ACM"
+upload_gib = 4096
+age_days = 180
+
+[[route]]
+to = "ATH"
+age_days = 180
+
+[[route]]
+to = "BBT"
+ratio = 1.0
+age_days = 180
+notes = ["seeding at least half of your snatched torrents"]
+
+[[route]]
+to = "CCT"
+
+[[route]]
+to = "D3"
+class = "Torrent Master"
+ratio = 1.5
+uploads = 50
+uploads_of = "Perfect FLAC"
+age_days = 365
+
+[[route]]
+to = "DIC"
+any = [
+  { uploads = 10, uploads_of = "music" },
+  { uploads = 15, uploads_of = "other" },
+]
+
+[[route]]
+to = "FF"
+
+[[route]]
+to = "GGn"
+age_days = 90
+
+[[route]]
+to = "HDB"
+class = "Torrent Master"
+seed_size_gib = 2048
+seed_time_days = 90
+uploads = 250
+uploads_of = "anime"
+age_days = 730
+updated = 2026-11-01
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "LzTr"
+age_days = 90
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "OTW"
+any = [
+  { seed_size_gib = 1024 },
+  { seed_time_days = 30 },
+]
+age_days = 90
+
+[[route]]
+to = "PTP"
+class = "Legend"
+age_days = 730
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+age_days = 180
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SM"
+updated = 2023-02-01
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, including AB"
+
+[[route]]
+to = "THD"
+
+[[route]]
+to = "U2"
+any = [
+  { notes = ["original content to contribute"] },
+  { notes = ["a screenshot of your anime collection with a short introduction to a recent anime"] },
+]

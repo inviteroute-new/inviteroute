@@ -1,0 +1,14 @@
+name = "Secret Cinema"
+invite_routes = false
+updated = 2026-01-01
+
+[[forum]]
+class = "Cinematographer"
+
+[[class]]
+name = "Cinematographer"
+any = [
+  { notes = ["50th overall percentile"] },
+  { notes = ["95th seeding percentile"] },
+]
+age_days = 60

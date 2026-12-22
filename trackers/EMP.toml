@@ -1,0 +1,51 @@
+name = "Empornium"
+invite_routes = false
+updated = 2026-01-01
+routes_updated = 2025-03-01
+
+[[forum]]
+class = "Great Perv"
+
+[[class]]
+name = "Great Perv"
+upload_gib = 100
+ratio = 1.05
+uploads = 5
+age_days = 56
+
+[[class]]
+name = "Sextreme Perv"
+upload_gib = 1024
+ratio = 1.05
+uploads = 50
+age_days = 91
+
+[[route]]
+to = "AB"
+class = "Sextreme Perv"
+age_days = 365
+
+[[route]]
+to = "ATH"
+age_days = 180
+updated = 2026-01-01
+
+[[route]]
+to = "GGn"
+age_days = 90
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SM"
+updated = 2023-04-01
+
+[[route]]
+to = "UNW"

@@ -1,0 +1,49 @@
+name = "Bibliotik"
+invite_routes = false
+updated = 2026-01-01
+routes_updated = 2024-11-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+any = [
+  { upload_gib = 1, uploads = 100 },
+  { upload_gib = 10, uploads = 10 },
+]
+ratio = 1.05
+age_days = 14
+
+[[class]]
+name = "Elite"
+upload_gib = 20
+ratio = 1.05
+uploads = 100
+age_days = 28
+
+[[route]]
+to = "LzTr"
+age_days = 365
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "PTP"
+class = "Elite"
+any = [
+  { uploads = 200, age_days = 1095 },
+  { uploads = 300, age_days = 730 },
+]
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "SceneHD"
+profiles = "2 other tracker profiles"
+age_days = 365
+
+[[route]]
+to = "TG"

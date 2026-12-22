@@ -1,0 +1,155 @@
+name = "PTerClub"
+updated = 2025-05-01
+routes_updated = 2023-06-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+download_gib = 50
+ratio = 1.05
+uploads = 10
+age_days = 35
+notes = ["10000 seeding points"]
+
+[[class]]
+name = "Elite User"
+age_days = 70
+updated = 2023-06-01
+
+[[class]]
+name = "Crazy User"
+age_days = 168
+updated = 2023-06-01
+
+[[class]]
+name = "Insane User"
+age_days = 224
+updated = 2023-06-01
+
+[[route]]
+to = "Audiences"
+class = "Elite User"
+
+[[route]]
+to = "AZ"
+upload_gib = 500
+age_days = 90
+
+[[route]]
+to = "BHDTV"
+upload_gib = 100
+
+[[route]]
+to = "BTSchool"
+upload_gib = 1000
+
+[[route]]
+to = "CG"
+age_days = 365
+
+[[route]]
+to = "DIC"
+class = "Crazy User"
+any = [
+  { uploads = 10, uploads_of = "music" },
+  { uploads = 15, uploads_of = "other" },
+]
+
+[[route]]
+to = "DiscFan"
+
+[[route]]
+to = "FSM"
+
+[[route]]
+to = "Gainbound"
+
+[[route]]
+to = "Hares"
+
+[[route]]
+to = "HDArea"
+class = "Elite User"
+
+[[route]]
+to = "HDCity"
+upload_gib = 1024
+
+[[route]]
+to = "HDDolby"
+
+[[route]]
+to = "HDPOST"
+
+[[route]]
+to = "HHCLUB"
+
+[[route]]
+to = "HD-O"
+upload_gib = 1024
+age_days = 365
+updated = 2025-05-01
+
+[[route]]
+to = "HTPT"
+
+[[route]]
+to = "HITPT"
+
+[[route]]
+to = "KeepFRDS"
+class = "Insane User"
+
+[[route]]
+to = "Milkie"
+
+[[route]]
+to = "M-Team"
+class = "Insane User"
+
+[[route]]
+to = "MDU"
+age_days = 56
+
+[[route]]
+to = "PTHome"
+class = "Elite User"
+
+[[route]]
+to = "PTSbao"
+
+[[route]]
+to = "RedLeaves"
+upload_gib = 500
+uploads = 1
+uploads_of = "audiobook"
+
+[[route]]
+to = "SpeedApp"
+
+[[route]]
+to = "SJTU"
+class = "Insane User"
+
+[[route]]
+to = "SM"
+
+[[route]]
+to = "TCCF"
+class = "Crazy User"
+
+[[route]]
+to = "TJUPT"
+class = "Crazy User"
+
+[[route]]
+to = "TT"
+class = "Elite User"
+uploads = 200
+uploads_of = "music"
+age_days = 90
+
+[[route]]
+to = "Xinglin"

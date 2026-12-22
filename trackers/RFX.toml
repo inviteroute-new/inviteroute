@@ -1,0 +1,33 @@
+name = "ReelFliX"
+updated = 2026-01-01
+routes_updated = 2025-08-01
+
+[[forum]]
+class = "Elite"
+
+[[class]]
+name = "Elite"
+upload_gib = 2560
+ratio = 1.2
+seed_time_days = 30
+age_days = 90
+
+[[route]]
+to = "HDCity"
+upload_gib = 10240
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "LUME"
+updated = 2026-02-01
+
+[[route]]
+to = "OTW"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "YS"

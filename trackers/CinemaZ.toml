@@ -1,0 +1,11 @@
+name = "CinemaZ"
+routes_updated = 2026-10-01
+
+[[route]]
+to = "AZ"
+forum = false
+class = "Member"
+upload_gib = 300
+ratio = 2.0
+age_days = 120
+notes = ["10000 bonus points", "seeding 5 torrents"]

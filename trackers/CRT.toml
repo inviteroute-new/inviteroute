@@ -1,0 +1,20 @@
+name = "Cathode-Ray.Tube"
+updated = 2026-01-01
+routes_updated = 2026-09-01
+
+[[forum]]
+class = "Analog Ace"
+
+[[class]]
+name = "Analog Ace"
+upload_gib = 5120
+ratio = 1.5
+uploads = 5
+age_days = 112
+notes = ["20 forum posts"]
+
+[[route]]
+to = "OTW"
+
+[[route]]
+to = "YS"

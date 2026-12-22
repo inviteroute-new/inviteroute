@@ -1,0 +1,54 @@
+name = "OurBits"
+updated = 2023-06-01
+routes_updated = 2023-06-01
+
+[[forum]]
+class = "Elite User"
+
+[[class]]
+name = "Elite User"
+download_gib = 350
+ratio = 2.5
+age_days = 70
+
+[[route]]
+to = "BeiTai"
+
+[[route]]
+to = "GPW"
+
+[[route]]
+to = "HTPT"
+
+[[route]]
+to = "HUDBT"
+
+[[route]]
+to = "HDU"
+
+[[route]]
+to = "JoyHD"
+
+[[route]]
+to = "MDU"
+
+[[route]]
+to = "Milkie"
+
+[[route]]
+to = "SJTU"
+download_gib = 1536
+ratio = 3.5
+
+[[route]]
+to = "TLFB"
+any = [
+  { class = "Crazy User" },
+  { notes = ["have 1TiB of content ready to cross-seed for 3 months"] },
+]
+
+[[route]]
+to = "Tasmanites"
+
+[[route]]
+to = "THD"

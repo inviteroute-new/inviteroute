@@ -1,0 +1,169 @@
+name = "PassThePopcorn"
+updated = 2026-01-01
+routes_updated = 2026-12-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 80
+ratio = 1.05
+uploads = 1
+age_days = 28
+
+[[class]]
+name = "Elite"
+upload_gib = 500
+ratio = 1.05
+uploads = 50
+age_days = 70
+
+[[class]]
+name = "Torrent Master"
+upload_gib = 1024
+ratio = 1.05
+uploads = 200
+age_days = 112
+
+[[route]]
+to = "AB"
+age_days = 90
+
+[[route]]
+to = "ATH"
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "AR"
+
+[[route]]
+to = "BBT"
+age_days = 180
+
+[[route]]
+to = "BHD"
+class = "Elite"
+age_days = 180
+
+[[route]]
+to = "BHDTV"
+
+[[route]]
+to = "BLU"
+
+[[route]]
+to = "CAST"
+age_days = 180
+
+[[route]]
+to = "CCC"
+age_days = 180
+
+[[route]]
+to = "CCT"
+age_days = 180
+
+[[route]]
+to = "CGP"
+
+[[route]]
+to = "D3"
+upload_gib = 1536
+uploads = 100
+age_days = 545
+
+[[route]]
+to = "DIC"
+uploads = 5
+
+[[route]]
+to = "FF"
+updated = 2024-11-01
+
+[[route]]
+to = "GGn"
+age_days = 90
+updated = 2024-11-01
+
+[[route]]
+to = "GPW"
+age_days = 90
+updated = 2024-11-01
+
+[[route]]
+to = "HD-F"
+age_days = 180
+updated = 2024-11-01
+
+[[route]]
+to = "HD-O"
+age_days = 365
+updated = 2024-11-01
+
+[[route]]
+to = "HDB"
+any = [
+  { class = "Torrent Master" },
+  { class = "Elite", personal_uploads = 40 },
+]
+age_days = 730
+updated = 2026-08-01
+
+[[route]]
+to = "HUNO"
+age_days = 90
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "LzTr"
+age_days = 180
+updated = 2024-11-01
+
+[[route]]
+to = "MAM"
+updated = 2024-11-01
+
+[[route]]
+to = "OPS"
+updated = 2024-11-01
+
+[[route]]
+to = "PHX"
+ratio = 1.51
+age_days = 365
+
+[[route]]
+to = "PxC"
+updated = 2024-11-01
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+age_days = 180
+
+[[route]]
+to = "RocketHD"
+updated = 2026-11-01
+
+[[route]]
+to = "SceneHD"
+age_days = 365
+updated = 2024-11-01
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, including PTP"
+updated = 2024-11-01
+
+[[route]]
+to = "TLFB"
+age_days = 90
+updated = 2024-11-01
+
+[[route]]
+to = "UNW"

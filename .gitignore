@@ -1,6 +1,3 @@
-*_
-/*.*
-deps
-!README.md
-!.gitignore
-!index.html
+__pycache__/
+.venv/
+_site/

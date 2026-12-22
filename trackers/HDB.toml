@@ -1,0 +1,83 @@
+name = "HDBits"
+updated = 2026-10-01
+routes_updated = 2024-11-01
+
+[[forum]]
+class = "1080i"
+age_days = 365
+notes = ["2FA, email and password unchanged for 1 month"]
+
+[[class]]
+name = "1080i"
+download_gib = 30
+ratio = 0.95
+age_days = 28
+updated = 2026-12-01
+
+[[class]]
+name = "1080p"
+download_gib = 500
+ratio = 1.4
+updated = 2026-12-01
+
+[[route]]
+to = "AB"
+
+[[route]]
+to = "ACM"
+
+[[route]]
+to = "ATH"
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "BHD"
+
+[[route]]
+to = "BLU"
+
+[[route]]
+to = "D3"
+class = "1080p"
+download_gib = 1536
+
+[[route]]
+to = "GGn"
+
+[[route]]
+to = "HD-F"
+class = "1080p"
+
+[[route]]
+to = "HD-O"
+class = "1080p"
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "OpenCD"
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "PTP"
+class = "1080p"
+age_days = 730
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, including HDB"
+
+[[route]]
+to = "THD"
+
+[[route]]
+to = "TTG"

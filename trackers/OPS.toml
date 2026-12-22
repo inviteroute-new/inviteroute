@@ -1,0 +1,101 @@
+name = "Orpheus"
+join = { method = "IRC interviews", url = "https://interview.orpheus.network/" }
+updated = 2026-01-01
+routes_updated = 2026-12-01
+
+[[forum]]
+class = "Elite"
+
+[[class]]
+name = "Elite"
+upload_gib = 100
+ratio = 1.05
+uploads = 50
+age_days = 28
+
+[[class]]
+name = "Torrent Master"
+upload_gib = 500
+ratio = 1.05
+uploads = 500
+age_days = 56
+updated = 2026-12-01
+
+[[route]]
+to = "ATH"
+age_days = 180
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "BHD"
+uploads = 250
+age_days = 365
+
+[[route]]
+to = "CCT"
+
+[[route]]
+to = "CRT"
+
+[[route]]
+to = "XB"
+age_days = 365
+
+[[route]]
+to = "GGn"
+age_days = 90
+
+[[route]]
+to = "HDB"
+class = "Torrent Master"
+any = [
+  { notes = ["seeding 500GiB of music (neutral leech excluded)"] },
+  { notes = ["seeding 100% of your snatches"] },
+  { notes = ["500 Perfect FLACs"] },
+  { age_days = 1095 },
+]
+min = 2
+age_days = 730
+notes = ["at least half of your uploads are music"]
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "LzTr"
+age_days = 180
+
+[[route]]
+to = "OpenCD"
+
+[[route]]
+to = "PHX"
+ratio = 1.1
+age_days = 365
+
+[[route]]
+to = "PTP"
+class = "Torrent Master"
+age_days = 730
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "SM"
+updated = 2023-02-01
+
+[[route]]
+to = "UNW"

@@ -1,0 +1,126 @@
+name = "BroadcasTheNet"
+invite_routes = false
+updated = 2025-01-01
+routes_updated = 2024-11-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+age_days = 28
+notes = ["250 snatches, including snatches of your uploads", "250000 bonus points, spent on the promotion", "250GiB uploaded and downloaded combined"]
+updated = 2025-01-01
+
+[[class]]
+name = "Elite"
+age_days = 164
+notes = ["1000 snatches, including snatches of your uploads", "850000 bonus points, spent on the promotion", "1TiB uploaded and downloaded combined"]
+updated = 2025-01-01
+
+[[class]]
+name = "Guru"
+age_days = 247
+notes = ["1500 snatches, including snatches of your uploads", "1500000 bonus points, spent on the promotion", "2.5TiB uploaded and downloaded combined"]
+updated = 2025-01-01
+
+[[class]]
+name = "Master"
+age_days = 365
+notes = ["3000 snatches, including snatches of your uploads", "3000000 bonus points, spent on the promotion", "7.5TiB uploaded and downloaded combined"]
+updated = 2025-01-01
+
+[[route]]
+to = "AB"
+age_days = 90
+updated = 2025-11-01
+
+[[route]]
+to = "ACM"
+age_days = 180
+
+[[route]]
+to = "ATH"
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "AR"
+updated = 2026-03-01
+
+[[route]]
+to = "AZ"
+age_days = 90
+
+[[route]]
+to = "BBT"
+age_days = 90
+
+[[route]]
+to = "BHD"
+class = "Guru"
+
+[[route]]
+to = "CAST"
+age_days = 180
+
+[[route]]
+to = "CCT"
+
+[[route]]
+to = "D3"
+class = "Elite"
+age_days = 545
+updated = 2026-03-01
+
+[[route]]
+to = "FF"
+
+[[route]]
+to = "GGn"
+age_days = 90
+
+[[route]]
+to = "HD-F"
+age_days = 180
+
+[[route]]
+to = "HDB"
+class = "Master"
+seed_size_gib = 2048
+seed_time_days = 62.5
+age_days = 730
+updated = 2025-05-01
+
+[[route]]
+to = "LzTr"
+age_days = 180
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "OPS"
+updated = 2026-03-01
+
+[[route]]
+to = "OTW"
+updated = 2026-03-01
+
+[[route]]
+to = "PTP"
+class = "Master"
+age_days = 730
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+age_days = 180
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, including BTN"

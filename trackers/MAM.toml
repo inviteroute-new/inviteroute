@@ -1,0 +1,100 @@
+name = "MyAnonaMouse"
+join = { method = "short interviews", url = "https://www.myanonamouse.net/inviteapp.php" }
+updated = 2026-01-01
+routes_updated = 2026-08-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 1024
+ratio = 2.0
+age_days = 180
+
+[[class]]
+name = "VIP"
+notes = ["purchased with bonus points"]
+
+[[route]]
+to = "ABT"
+profiles = "Other tracker profiles or ratio proofs"
+
+[[route]]
+to = "BBT"
+
+[[route]]
+to = "BLU"
+any = [
+  { uploads = 15 },
+  { age_days = 365 },
+]
+updated = 2026-11-01
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "CAST"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DCC"
+
+[[route]]
+to = "DT"
+updated = 2026-09-01
+
+[[route]]
+to = "LUME"
+
+[[route]]
+to = "Milkie"
+
+[[route]]
+to = "PHX"
+age_days = 365
+updated = 2026-12-01
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "RocketHD"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "Shazbat"
+class = "VIP"
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, including MAM"
+
+[[route]]
+to = "UNW"
+uploads = 25
+
+[[route]]
+to = "Xspeeds"
+class = "VIP"
+
+[[route]]
+to = "YS"

@@ -1,0 +1,20 @@
+name = "KamePT"
+updated = 2023-10-01
+routes_updated = 2023-10-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+download_gib = 50
+ratio = 1.05
+age_days = 28
+notes = ["40,000 seed points"]
+
+[[route]]
+to = "MDU"
+
+[[route]]
+to = "RedLeaves"
+age_days = 90

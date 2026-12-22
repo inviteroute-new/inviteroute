@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="description" content="The Graph" />
+	<meta charset=utf-8 />
+	<meta name="viewport" content="user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, minimal-ui">
+	<title>The Graph</title>
+	<style>
+{% include "graph.css" %}
+	</style>
+</head>
+<body>
+	<div id="cy"></div>
+	<div id="pathdesc"></div>
+	<div id="options">
+		<div>
+			<input type="checkbox" id="abbrev" checked />
+			<label for="abbrev">Abbreviate tracker names</label>
+		</div>
+		<div>
+			<input type="checkbox" id="nodeadends" checked />
+			<label for="nodeadends">Remove dead ends</label>
+		</div>
+		<button id="relayout">Refresh layout</button>
+	</div>
+	<div id="pathfind">
+		<div>
+			Source&nbsp;<select id="source-select"><option value="any">Direct routes</option><option value="mine">My trackers</option></select><button id="swap">Swap</button>
+		</div>
+		<div>
+			Target&nbsp;<select id="target-select"><option value="any">Direct routes</option></select>
+		</div>
+		<div id="mine" style="display:none"></div>
+		<div>
+			<input type="checkbox" id="unknownwait" />
+			<label for="unknownwait">Assume shortest unknown waits</label>
+		</div>
+		<div>
+			<input type="checkbox" id="fewest" />
+			<label for="fewest">Fewest trackers first</label>
+		</div>
+		<div>
+			<input type="checkbox" id="pathonly" />
+			<label for="pathonly">Hide elements not on path</label>
+		</div>
+		<div>
+			<input type="checkbox" id="showpathdesc" checked />
+			<label for="showpathdesc">Show path description</label>
+		</div>
+		<div>
+			<input type="checkbox" id="showtrackerinfo" />
+			<label for="showtrackerinfo">Explain classes and invite forums</label>
+		</div>
+	</div>
+	<div style="position:absolute;bottom:0.5em;right:0.5em;text-align:right;">
+		<a href="sheet.html" style="color:#f0f">Static sheet view</a><br>
+		Click on circles and arrows to get additional information.<br>
+		See the <a href="https://github.com/inviteroute-new/inviteroute" style="color:#f0f">GitHub repository</a> for ways to contribute data.
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/cytoscape@3.35.1/dist/cytoscape.min.js" integrity="sha384-pT6fKPailJifTmIa6GL1xAvPlHg4V4qSyBkIqkm+5COPhcCegbxvDjXt81Pgm3uU" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@floating-ui/core@1.8.1/dist/floating-ui.core.umd.min.js" integrity="sha384-+BmZjiQu0LHULj7L16Hj93WTY4fkxG1Tkgj+xujqcURMyJzfGsDhVhu550jOowmF" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@floating-ui/dom@1.8.1/dist/floating-ui.dom.umd.min.js" integrity="sha384-aUu0L7CuGDNdeTr+Vo2ybUACtR/L2yk6J4w1ONSu3OhWSADTrSTAFYnbRd0PJNWV" crossorigin="anonymous"></script>
+
+	<script type="text/javascript">
+	const elements = [
+{% for e in nodes + edges %}
+{data:{{ e | tojson }}},
+{% endfor %}
+	];
+	const style = {% filter tojson %}{% include "cytoscape.css" %}{% endfilter %};
+
+{% include "graph.js" %}
+	</script>
+</body>
+</html>

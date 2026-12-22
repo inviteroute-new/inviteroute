@@ -1,0 +1,12 @@
+name = "RocketHD"
+updated = 2026-01-01
+
+[[forum]]
+class = "Lunar Explorer"
+
+[[class]]
+name = "Lunar Explorer"
+upload_gib = 2048
+ratio = 1.0
+seed_time_days = 30
+age_days = 60

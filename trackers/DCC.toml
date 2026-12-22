@@ -1,0 +1,28 @@
+name = "DigitalCore.Club"
+updated = 2026-10-01
+routes_updated = 2026-08-01
+
+[[forum]]
+class = "Sentry"
+
+[[class]]
+name = "Sentry"
+upload_gib = 1200
+ratio = 1.1
+age_days = 210
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "MNS"
+upload_gib = 3072
+
+[[route]]
+to = "YS"

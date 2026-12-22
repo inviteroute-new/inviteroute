@@ -1,0 +1,29 @@
+name = "Cinemageddon"
+updated = 2026-01-01
+routes_updated = 2025-03-01
+
+[[forum]]
+class = "Superfan"
+
+[[class]]
+name = "Superfan"
+upload_gib = 200
+download_gib = 20
+ratio = 1.5
+
+[[route]]
+to = "GPW"
+uploads = 10
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SG"
+
+[[route]]
+to = "UNW"
+uploads = 5

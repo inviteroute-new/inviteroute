@@ -1,0 +1,185 @@
+name = "Redacted"
+invite_routes = false
+join = { method = "IRC interviews", url = "https://interviewfor.red/" }
+updated = 2026-01-01
+routes_updated = 2026-12-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 25
+ratio = 0.65
+uploads = 5
+age_days = 14
+
+[[class]]
+name = "Elite"
+upload_gib = 100
+ratio = 0.65
+uploads = 50
+age_days = 28
+
+[[class]]
+name = "Torrent Master"
+upload_gib = 500
+ratio = 0.65
+uploads = 500
+age_days = 56
+
+[[route]]
+to = "AB"
+any = [
+  { age_days = 365 },
+  { class = "Elite", age_days = 180 },
+]
+
+[[route]]
+to = "ATH"
+age_days = 180
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "AR"
+ratio = 1.0
+age_days = 180
+
+[[route]]
+to = "BBT"
+age_days = 180
+
+[[route]]
+to = "BHD"
+class = "Torrent Master"
+age_days = 545
+
+[[route]]
+to = "BLU"
+personal_uploads = 1
+uploads_of = "Perfect FLAC physical media"
+
+[[route]]
+to = "CCC"
+profiles = "1 or 2 other tracker profiles"
+
+[[route]]
+to = "CCT"
+
+[[route]]
+to = "CGP"
+age_days = 180
+
+[[route]]
+to = "D3"
+class = "Elite"
+ratio = 1.5
+uploads = 100
+uploads_of = "untrumpable Perfect FLAC physical media"
+age_days = 365
+
+[[route]]
+to = "DCC"
+
+[[route]]
+to = "DIC"
+uploads = 10
+uploads_of = "music"
+age_days = 365
+
+[[route]]
+to = "XB"
+age_days = 365
+
+[[route]]
+to = "GGn"
+age_days = 90
+
+[[route]]
+to = "GPW"
+age_days = 28
+
+[[route]]
+to = "HDB"
+class = "Torrent Master"
+any = [
+  { notes = ["seeding 500GiB of music (neutral leech excluded)"] },
+  { notes = ["seeding 100% of your snatches"] },
+  { notes = ["500 Perfect FLACs"] },
+  { age_days = 1095 },
+]
+min = 2
+age_days = 730
+notes = ["at least half of your uploads are music"]
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "LzTr"
+age_days = 180
+
+[[route]]
+to = "MNS"
+age_days = 180
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "OPS"
+updated = 2026-09-01
+
+[[route]]
+to = "PHX"
+ratio = 1.1
+age_days = 365
+
+[[route]]
+to = "PTP"
+class = "Torrent Master"
+age_days = 730
+notes = ["at least half of your uploads are music"]
+
+[[route]]
+to = "PxC"
+age_days = 56
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+age_days = 180
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RocketHD"
+
+[[route]]
+to = "SceneHD"
+age_days = 180
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "SM"
+
+[[route]]
+to = "TG"
+profiles = "2 or 3 tracker profiles, each with 60GiB upload, 1.05 ratio and 6 months account age"
+age_days = 180
+
+[[route]]
+to = "TLFB"
+age_days = 90
+
+[[route]]
+to = "UNW"
+
+[[route]]
+to = "ULCX"

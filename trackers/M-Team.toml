@@ -1,0 +1,57 @@
+name = "M-Team"
+updated = 2026-01-01
+routes_updated = 2023-06-01
+
+[[forum]]
+class = "Elite User"
+
+[[class]]
+name = "Elite User"
+download_gib = 400
+ratio = 3.0
+age_days = 56
+
+[[route]]
+to = "BeiTai"
+
+[[route]]
+to = "DiscFan"
+age_days = 200
+updated = 2025-08-01
+
+[[route]]
+to = "DragonHD"
+upload_gib = 2048
+updated = 2025-08-01
+
+[[route]]
+to = "FSM"
+
+[[route]]
+to = "GPW"
+class = "Crazy User"
+upload_gib = 500
+uploads = 1
+uploads_of = "movie"
+age_days = 84
+updated = 2025-08-01
+
+[[route]]
+to = "Hares"
+
+[[route]]
+to = "HDPOST"
+
+[[route]]
+to = "HDPT"
+
+[[route]]
+to = "HHCLUB"
+
+[[route]]
+to = "HTPT"
+
+[[route]]
+to = "JoyHD"
+upload_gib = 1024
+updated = 2025-08-01

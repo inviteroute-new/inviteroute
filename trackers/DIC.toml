@@ -1,0 +1,58 @@
+name = "Dolphin Is Coming"
+updated = 2026-01-01
+routes_updated = 2023-06-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 25
+ratio = 1.05
+uploads = 5
+age_days = 14
+
+[[route]]
+to = "BTSchool"
+
+[[route]]
+to = "BYRBT"
+
+[[route]]
+to = "GPW"
+
+[[route]]
+to = "HD4FANS"
+download_gib = 15
+ratio = 1.2
+uploads = 10
+uploads_of = "lossless"
+notes = ["30 torrents snatched"]
+
+[[route]]
+to = "HDArea"
+uploads = 10
+age_days = 28
+
+[[route]]
+to = "HDSky"
+download_gib = 30
+ratio = 1.2
+uploads = 20
+age_days = 90
+
+[[route]]
+to = "HTPT"
+
+[[route]]
+to = "NPUPT"
+
+[[route]]
+to = "PTer"
+age_days = 90
+
+[[route]]
+to = "U2"
+uploads = 5
+uploads_of = "lossless anime"
+age_days = 21

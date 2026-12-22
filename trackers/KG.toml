@@ -1,0 +1,31 @@
+name = "KaraGarga"
+invite_routes = false
+routes_updated = 2024-11-01
+
+[[route]]
+to = "ACM"
+
+[[route]]
+to = "CCT"
+class = "Power User"
+uploads = 5
+
+[[route]]
+to = "GGn"
+class = "Power User"
+age_days = 90
+
+[[route]]
+to = "PTP"
+any = [
+  { uploads = 250, uploads_of = "movie" },
+  { notes = ["30 completed subtitle pots"] },
+]
+age_days = 730
+updated = 2025-11-01
+
+[[route]]
+to = "UNW"
+class = "Power User"
+uploads = 5
+age_days = 90

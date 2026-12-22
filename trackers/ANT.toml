@@ -1,0 +1,89 @@
+name = "Anthelion"
+updated = 2026-01-01
+routes_updated = 2026-02-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 1024
+ratio = 1.0
+any = [
+  { uploads = 5 },
+  { notes = ["10 torrents adopted"] },
+]
+age_days = 30
+notes = ["25000 Orbs"]
+
+[[class]]
+name = "Fanatic"
+upload_gib = 2048
+ratio = 1.5
+any = [
+  { uploads = 25 },
+  { uploads = 5, notes = ["50 torrents adopted"] },
+]
+age_days = 90
+notes = ["100000 Orbs"]
+
+[[route]]
+to = "ATH"
+age_days = 180
+
+[[route]]
+to = "BBT"
+age_days = 90
+
+[[route]]
+to = "BHD"
+class = "Elite"
+any = [
+  { uploads = 100 },
+  { uploads = 10, notes = ["200 torrents adopted"] },
+]
+upload_gib = 5120
+ratio = 2.5
+age_days = 545
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "CRT"
+age_days = 90
+
+[[route]]
+to = "CinemaZ"
+class = "Fanatic"
+age_days = 180
+
+[[route]]
+to = "LST"
+age_days = 90
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "OPS"
+class = "Fanatic"
+age_days = 180
+
+[[route]]
+to = "OTW"
+age_days = 90
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "UNW"
+age_days = 90

@@ -1,0 +1,14 @@
+name = "HD-Torrents"
+updated = 2026-01-01
+routes_updated = 2025-11-01
+
+[[forum]]
+class = "HD Monster"
+
+[[class]]
+name = "HD Monster"
+upload_gib = 250
+ratio = 2.0
+
+[[route]]
+to = "DCC"

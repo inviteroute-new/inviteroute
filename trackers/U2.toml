@@ -1,0 +1,73 @@
+name = "U2.dmhy.org (U2分享園@動漫花園)"
+updated = 2026-01-01
+routes_updated = 2023-03-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+download_gib = 50
+ratio = 1.05
+age_days = 56
+
+[[class]]
+name = "Elite User"
+download_gib = 120
+ratio = 1.55
+age_days = 56
+
+[[class]]
+name = "Crazy User"
+download_gib = 300
+ratio = 2.05
+age_days = 105
+
+[[class]]
+name = "Insane User"
+download_gib = 500
+ratio = 2.55
+age_days = 175
+
+[[route]]
+to = "Audiences"
+class = "Insane User"
+seed_size_gib = 1024
+notes = ["proof of ACG content"]
+updated = 2025-11-01
+
+[[route]]
+to = "Azusa"
+
+[[route]]
+to = "GMgard"
+
+[[route]]
+to = "GPW"
+class = "Crazy User"
+uploads = 1
+updated = 2025-11-01
+
+[[route]]
+to = "HDWinG"
+class = "Insane User"
+updated = 2023-04-01
+
+[[route]]
+to = "HTPT"
+class = "Elite User"
+updated = 2023-04-01
+
+[[route]]
+to = "KamePT"
+class = "Elite User"
+updated = 2025-11-01
+
+[[route]]
+to = "PTer"
+class = "Crazy User"
+age_days = 180
+updated = 2026-02-01
+
+[[route]]
+to = "Xinglin"

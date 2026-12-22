@@ -1,0 +1,20 @@
+name = "Open.CD"
+updated = 2023-06-01
+routes_updated = 2023-06-01
+
+[[forum]]
+any = [
+  { download_gib = 60 },
+  { uploads = 20 },
+]
+ratio = 2.0
+age_days = 70
+
+[[route]]
+to = "BYRBT"
+
+[[route]]
+to = "PTer"
+download_gib = 200
+ratio = 2.5
+age_days = 180

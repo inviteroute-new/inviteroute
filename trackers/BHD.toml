@@ -1,0 +1,77 @@
+name = "BeyondHD"
+updated = 2026-01-01
+routes_updated = 2025-12-01
+
+[[forum]]
+class = "Pro"
+
+[[class]]
+name = "Pro"
+upload_gib = 1280
+ratio = 0.7
+seed_size_gib = 500
+seed_time_days = 30
+age_days = 180
+notes = ["60 completed seeds"]
+
+[[class]]
+name = "King"
+age_days = 730
+
+[[route]]
+to = "ATH"
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "CCT"
+age_days = 365
+
+[[route]]
+to = "CRT"
+ratio = 1.0
+
+[[route]]
+to = "XB"
+age_days = 365
+
+[[route]]
+to = "HDB"
+class = "King"
+uploads = 100
+
+[[route]]
+to = "HUNO"
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "OTW"
+ratio = 1.3
+
+[[route]]
+to = "PTP"
+class = "King"
+uploads = 100
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "SM"
+updated = 2023-03-01
+
+[[route]]
+to = "UNW"

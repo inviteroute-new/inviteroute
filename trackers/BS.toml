@@ -1,0 +1,41 @@
+name = "BrokenStones"
+updated = 2026-06-01
+routes_updated = 2026-06-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 50
+ratio = 1.05
+uploads = 1
+age_days = 28
+
+[[route]]
+to = "LST"
+class = "Elite"
+age_days = 270
+updated = 2026-09-01
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "OTW"
+class = "Extreme User"
+seed_size_gib = 10
+updated = 2026-09-01
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "YS"

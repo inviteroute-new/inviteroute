@@ -1,0 +1,6 @@
+name = "SpeedApp"
+routes_updated = 2026-01-01
+
+[[route]]
+to = "RTF"
+notes = ["login with a SpeedApp account"]

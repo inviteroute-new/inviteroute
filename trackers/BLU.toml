@@ -1,0 +1,72 @@
+name = "Blutopia"
+updated = 2026-01-01
+routes_updated = 2026-10-01
+
+[[forum]]
+any = [
+  { class = "BluExtremist" },
+  { class = "BluSeeder" },
+]
+
+[[class]]
+name = "BluExtremist"
+upload_gib = 20480
+ratio = 0.4
+age_days = 90
+
+[[class]]
+name = "BluSeeder"
+ratio = 0.4
+seed_size_gib = 5120
+seed_time_days = 30
+age_days = 30
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "CCT"
+uploads = 10
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DT"
+age_days = 180
+
+[[route]]
+to = "XB"
+age_days = 365
+
+[[route]]
+to = "LST"
+age_days = 180
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "MNS"
+upload_gib = 3072
+age_days = 180
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "UNW"
+uploads = 5
+
+[[route]]
+to = "YS"

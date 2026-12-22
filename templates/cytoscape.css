@@ -1,0 +1,57 @@
+node {
+	background-color: #6a6;
+	label: data(id);
+	color: #0f0;
+	text-outline-color: #000;
+	text-outline-width: 2;
+}
+
+node[?direct] {
+	shape: round-rectangle;
+}
+
+node.mine {
+	shape: star;
+}
+
+node[?noinvites] {
+	background-color: #aa6;
+	color: #ff0;
+}
+
+node.deadend {
+	background-color: #a66;
+	color: #f00;
+}
+
+.hide {
+	display: none;
+}
+
+[?path] {
+	z-index: 4;
+}
+
+node[?path] {
+	background-color: #6aa;
+	color: #0ff;
+}
+
+edge {
+	width: 1;
+	line-color: #666;
+	target-arrow-color: #666;
+	target-arrow-shape: triangle;
+	curve-style: bezier;
+}
+
+edge[?unknown] {
+	line-style: dashed;
+	line-dash-pattern: 6 4;
+}
+
+edge[?path] {
+	width: 4;
+	line-color: #6bb;
+	target-arrow-color: #6bb;
+}

@@ -1,0 +1,21 @@
+name = "ToTheGlory"
+updated = 2026-01-01
+routes_updated = 2026-01-01
+
+[[forum]]
+class = "TeraByte"
+
+[[class]]
+name = "TeraByte"
+download_gib = 500
+ratio = 2.5
+age_days = 56
+
+[[route]]
+to = "Audiences"
+class = "PetaByte"
+seed_size_gib = 2048
+notes = ["only Audiences official torrents count"]
+
+[[route]]
+to = "TLFB"

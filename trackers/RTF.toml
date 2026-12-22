@@ -1,0 +1,20 @@
+name = "RetroFlix"
+updated = 2026-01-01
+routes_updated = 2026-09-01
+
+[[forum]]
+class = "Movie Lover"
+
+[[class]]
+name = "Movie Lover"
+download_gib = 50
+ratio = 1.05
+age_days = 28
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "MNS"
+upload_gib = 3072
+age_days = 180

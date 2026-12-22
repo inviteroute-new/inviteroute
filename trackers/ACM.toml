@@ -1,0 +1,15 @@
+name = "AsianCinema"
+updated = 2026-01-01
+routes_updated = 2026-02-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 1024
+age_days = 30
+
+[[route]]
+to = "LUME"
+age_days = 90

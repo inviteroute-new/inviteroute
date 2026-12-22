@@ -1,0 +1,171 @@
+name = "Great Poster Wall"
+updated = 2026-01-01
+routes_updated = 2025-08-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+download_gib = 200
+ratio = 1.2
+uploads = 1
+age_days = 14
+
+[[class]]
+name = "Elite"
+download_gib = 500
+ratio = 1.2
+uploads = 25
+age_days = 28
+
+[[route]]
+to = "1PTBA"
+
+[[route]]
+to = "3Wmg"
+updated = 2023-06-01
+
+[[route]]
+to = "52PT"
+
+[[route]]
+to = "BeiTai"
+updated = 2023-06-01
+
+[[route]]
+to = "BHDTV"
+class = "Elite"
+
+[[route]]
+to = "BTSchool"
+
+[[route]]
+to = "BYRBT"
+
+[[route]]
+to = "DIC"
+uploads = 5
+uploads_of = "moderation-checked"
+age_days = 365
+
+[[route]]
+to = "DiscFan"
+
+[[route]]
+to = "DragonHD"
+
+[[route]]
+to = "HaiDan"
+
+[[route]]
+to = "Hares"
+download_gib = 500
+uploads = 10
+notes = ["50 torrents snatched"]
+updated = 2023-06-01
+
+[[route]]
+to = "HD4FANS"
+class = "Elite"
+download_gib = 800
+uploads = 50
+notes = ["50 torrents snatched"]
+updated = 2023-06-01
+
+[[route]]
+to = "HDArea"
+updated = 2023-06-01
+
+[[route]]
+to = "HDAtmos"
+updated = 2023-06-01
+
+[[route]]
+to = "HDCity"
+
+[[route]]
+to = "HDFans"
+
+[[route]]
+to = "HDPOST"
+updated = 2023-06-01
+
+[[route]]
+to = "HDtime"
+
+[[route]]
+to = "HDU"
+
+[[route]]
+to = "HITPT"
+
+[[route]]
+to = "HTPT"
+updated = 2023-06-01
+
+[[route]]
+to = "HUDBT"
+
+[[route]]
+to = "JoyHD"
+
+[[route]]
+to = "MDU"
+uploads = 3
+uploads_of = "moderation-checked Japanese or anime"
+age_days = 28
+notes = ["300GiB seed size of Japanese or anime films, with a torrent client screenshot as proof"]
+
+[[route]]
+to = "NPUPT"
+updated = 2023-06-01
+
+[[route]]
+to = "NYPT"
+uploads = 5
+updated = 2023-06-01
+
+[[route]]
+to = "PTer"
+class = "Elite"
+age_days = 180
+updated = 2026-02-01
+
+[[route]]
+to = "PTHome"
+class = "Elite"
+
+[[route]]
+to = "RedLeaves"
+age_days = 90
+updated = 2023-06-01
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SJTU"
+any = [
+  { class = "Elite", age_days = 365 },
+  { class = "Torrent Master", age_days = 180 },
+]
+
+[[route]]
+to = "SoulVoice"
+
+[[route]]
+to = "U2"
+any = [
+  { uploads = 5, uploads_of = "moderation-checked, alive ACG", notes = ["uploaded at least 1 month ago"] },
+  { notes = ["photos of your physical ACG collection"] },
+]
+age_days = 84
+updated = 2026-02-01
+
+[[route]]
+to = "Wintersakura"
+
+[[route]]
+to = "Xinglin"
+updated = 2023-06-01

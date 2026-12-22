@@ -1,0 +1,95 @@
+{% macro wait(r) %}
+{% if r.unknown and not r.days %}unknown{% else %}{{ "at least " if r.unknown }}{{ "%g" | format(r.days) }}&nbsp;{{ "day" if r.days == 1 else "days" }}{% endif %}
+{% endmacro %}
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="description" content="The Sheet" />
+	<meta charset=utf-8 />
+	<meta name="viewport" content="user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, minimal-ui">
+	<title>The Sheet</title>
+	<style>
+	@media (prefers-color-scheme: light) {
+		:root {
+			--bg: white;
+			--color: black;
+		}
+		a {
+			color: #9f009f;
+		}
+	}
+	@media (prefers-color-scheme: dark) {
+		:root {
+			--bg: black;
+			--color: white;
+		}
+		a {
+			color: #ff00ff;
+		}
+	}
+	a[href^="#"] {
+		color: var(--color) !important;
+		text-decoration: none;
+	}
+	html, body {
+		background-color: var(--bg);
+		color: var(--color);
+		font: 16px sans-serif;
+		margin: 0;
+		padding: 0;
+	}
+	.spacer { height: 8px; }
+	#main {
+		border-spacing: 3px;
+		border-collapse: separate;
+	}
+	#h {
+		position: sticky;
+		top: 3px;
+		background-color: var(--bg);
+	}
+	td,th {
+		border: 1px var(--color) solid;
+		padding: 3px;
+		font-weight: normal;
+	}
+	.arrow { font-size:0; }
+	.arrow::before { font-size:initial;content: " → "; }
+	@media (max-aspect-ratio: 5/6) {
+		#main {
+			margin: 0;
+			width: 100%;
+			overflow-x: auto;
+		}
+	}
+	@media (min-aspect-ratio: 8/5) {
+		#main {
+			margin: auto;
+			max-width: 50%;
+		}
+	}
+	</style>
+</head>
+<body>
+<table id="main">
+<tr style="padding:8px"><td colspan="4">
+	<a href="index.html">Interactive graph view</a><br>
+	See the <a href="https://github.com/inviteroute-new/inviteroute">GitHub repository</a> for ways to contribute data.
+</td></tr>
+<tr class="spacer"></tr>
+<tr id="h">
+<th scope="col">Thread</th>
+<th scope="col">Required&nbsp;age</th>
+<th scope="col">Additional&nbsp;information</th>
+<th scope="col">Last&nbsp;checked</th>
+</tr>
+{% for s in sections %}
+<tr><td colspan="4" id="{{ s.node.id }}">{{ s.node.name }} ({{ s.node.id }})<br>{{ s.node.info | safe }}</td></tr>
+{% for r in s.routes %}
+<tr><th scope="row">{{ r.source }}<span class="arrow">-&gt;</span>{% if r.target in ids %}<a href="#{{ r.target }}">{{ r.target }}</a>{% else %}{{ r.target }}{% endif %}</th><td>{{ wait(r) }}</td><td>{{ r.info | safe }}</td><td>{{ (r.checked or "") | replace(" ", "&nbsp;" | safe) }}</td></tr>
+{% endfor %}
+<tr class="spacer"></tr>
+{% endfor %}
+</table>
+</body>
+</html>

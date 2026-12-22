@@ -1,0 +1,75 @@
+name = "LST"
+updated = 2026-03-01
+routes_updated = 2026-04-01
+
+[[forum]]
+any = [
+  { class = "Whale" },
+  { class = "Sailboat" },
+]
+
+[[class]]
+name = "Whale"
+any = [
+  { upload_gib = 25600 },
+  { seed_size_gib = 6144 },
+]
+ratio = 1.0
+seed_time_days = 30
+uploads = 10
+age_days = 120
+
+[[class]]
+name = "Sailboat"
+ratio = 1.0
+seed_size_gib = 10240
+seed_time_days = 60
+age_days = 180
+
+[[class]]
+name = "Leviathan"
+any = [
+  { upload_gib = 51200 },
+  { seed_size_gib = 20480 },
+]
+uploads = 15
+
+[[class]]
+name = "Ship"
+seed_size_gib = 20480
+
+[[route]]
+to = "ATH"
+any = [
+  { class = "Leviathan" },
+  { class = "Ship" },
+]
+ratio = 1.5
+seed_time_days = 90
+age_days = 365
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DCC"
+
+[[route]]
+to = "XB"
+class = "Whale"
+age_days = 365
+
+[[route]]
+to = "LUME"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "SP"
+
+[[route]]
+to = "ULCX"

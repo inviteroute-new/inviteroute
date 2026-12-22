@@ -1,0 +1,53 @@
+name = "YuScene"
+updated = 2026-12-01
+routes_updated = 2026-08-01
+
+[[forum]]
+any = [
+  { class = "Super User" },
+  { class = "Seeder" },
+]
+
+[[class]]
+name = "Super User"
+upload_gib = 5120
+ratio = 0.7
+age_days = 60
+
+[[class]]
+name = "Seeder"
+ratio = 0.7
+seed_size_gib = 4096
+age_days = 30
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "MNS"
+upload_gib = 3072
+age_days = 180
+
+[[route]]
+to = "SP"
+seed_size_gib = 1024
+seed_time_days = 30
+age_days = 90
+
+[[route]]
+to = "UNW"
+uploads = 1
+updated = 2026-09-01
+
+[[route]]
+to = "ULCX"

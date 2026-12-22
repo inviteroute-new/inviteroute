@@ -1,0 +1,149 @@
+name = "GazelleGames.net"
+updated = 2026-03-01
+routes_updated = 2026-10-01
+
+[[forum]]
+class = "Pro Gamer"
+
+[[forum]]
+class = "Legendary Gamer"
+
+[[class]]
+name = "Pro Gamer"
+age_days = 30
+notes = ["1200 achievement points"]
+
+[[class]]
+name = "Legendary Gamer"
+age_days = 90
+notes = ["3000 achievement points"]
+
+[[class]]
+name = "Elite Gamer"
+notes = ["2100 achievement points"]
+updated = 2026-12-01
+
+[[class]]
+name = "Master Gamer"
+notes = ["4200 achievement points"]
+updated = 2026-12-01
+
+[[route]]
+to = "AB"
+class = "Elite Gamer"
+age_days = 180
+
+[[route]]
+to = "ATH"
+age_days = 180
+
+[[route]]
+to = "ANT"
+
+[[route]]
+to = "BBT"
+age_days = 180
+
+[[route]]
+to = "BHD"
+forum = "Legendary Gamer"
+updated = 2026-12-01
+
+[[route]]
+to = "CAST"
+age_days = 365
+
+[[route]]
+to = "CCT"
+age_days = 365
+
+[[route]]
+to = "CGP"
+age_days = 180
+updated = 2026-12-01
+
+[[route]]
+to = "CRT"
+ratio = 1.0
+
+[[route]]
+to = "D3"
+class = "Elite Gamer"
+age_days = 545
+notes = ["3TiB upload buffer"]
+
+[[route]]
+to = "DIC"
+any = [
+  { uploads = 10, uploads_of = "music" },
+  { uploads = 15, uploads_of = "other" },
+]
+
+[[route]]
+to = "XB"
+age_days = 365
+
+[[route]]
+to = "FF"
+
+[[route]]
+to = "HDB"
+forum = "Legendary Gamer"
+class = "Master Gamer"
+any = [
+  { seed_size_gib = 2048, seed_time_days = 60 },
+  { seed_time_days = 150 },
+]
+uploads = 250
+age_days = 730
+updated = 2026-12-01
+
+[[route]]
+to = "LzTr"
+age_days = 180
+
+[[route]]
+to = "MAM"
+
+[[route]]
+to = "OpenCD"
+class = "Elite Gamer"
+age_days = 180
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "PTP"
+forum = "Legendary Gamer"
+class = "Master Gamer"
+uploads = 250
+age_days = 730
+updated = 2026-12-01
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+age_days = 180
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RocketHD"
+
+[[route]]
+to = "SP"
+seed_size_gib = 1024
+
+[[route]]
+to = "UNW"
+class = "Elite Gamer"
+uploads = 5
+uploads_of = "video game"
+
+[[route]]
+to = "YS"

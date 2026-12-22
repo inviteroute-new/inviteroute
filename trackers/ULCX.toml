@@ -1,0 +1,36 @@
+name = "Upload.cx"
+updated = 2026-01-01
+routes_updated = 2026-08-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 3072
+ratio = 1.0
+age_days = 84
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DCC"
+
+[[route]]
+to = "LST"
+age_days = 90
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "MNS"
+age_days = 180
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "YS"

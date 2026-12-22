@@ -1,0 +1,60 @@
+name = "Luminarr"
+updated = 2026-03-01
+routes_updated = 2026-08-01
+
+[[forum]]
+any = [
+  { class = "Archivist" },
+  { class = "Elite" },
+]
+
+[[class]]
+name = "Archivist"
+upload_gib = 10240
+ratio = 1.0
+seed_size_gib = 10240
+seed_time_days = 60
+age_days = 90
+
+[[class]]
+name = "Elite"
+upload_gib = 10240
+ratio = 1.0
+uploads = 50
+age_days = 90
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DT"
+updated = 2026-09-01
+
+[[route]]
+to = "MNS"
+age_days = 180
+
+[[route]]
+to = "OTW"
+seed_size_gib = 1024
+seed_time_days = 180
+age_days = 365
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "SP"
+seed_size_gib = 1024
+
+[[route]]
+to = "ULCX"
+
+[[route]]
+to = "YS"

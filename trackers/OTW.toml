@@ -1,0 +1,15 @@
+name = "OldToons.world"
+updated = 2026-07-01
+routes_updated = 2026-08-01
+
+[[forum]]
+class = "ExtremeUser"
+
+[[class]]
+name = "ExtremeUser"
+upload_gib = 20480
+ratio = 0.4
+age_days = 90
+
+[[route]]
+to = "BS"

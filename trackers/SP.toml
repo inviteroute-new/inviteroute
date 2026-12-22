@@ -1,0 +1,46 @@
+name = "Seedpool"
+updated = 2026-01-01
+routes_updated = 2026-12-01
+
+[[forum]]
+class = "SuperPool"
+
+[[class]]
+name = "SuperPool"
+ratio = 1.0
+seed_size_gib = 1024
+age_days = 180
+
+[[route]]
+to = "BS"
+
+[[route]]
+to = "CBR"
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "DCC"
+
+[[route]]
+to = "DT"
+class = "Uberpool"
+
+[[route]]
+to = "LUME"
+
+[[route]]
+to = "PxC"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "RTF"
+
+[[route]]
+to = "ULCX"
+
+[[route]]
+to = "YS"

@@ -1,0 +1,56 @@
+name = "AlphaRatio"
+updated = 2026-01-01
+routes_updated = 2026-06-01
+
+[[forum]]
+class = "Sphinx"
+
+[[class]]
+name = "Sphinx"
+upload_gib = 3276.8
+age_days = 182
+notes = ["1.44 million seed bonus points"]
+
+[[class]]
+name = "Satyr"
+upload_gib = 12288
+age_days = 420
+notes = ["2.4 million seed bonus points"]
+
+[[class]]
+name = "Adonis"
+upload_gib = 12288
+age_days = 420
+notes = ["2.0 million seed bonus points", "50USD or greater donation"]
+
+[[route]]
+to = "ATH"
+
+[[route]]
+to = "CRT"
+ratio = 1.0
+
+[[route]]
+to = "HH"
+age_days = 365
+
+[[route]]
+to = "LST"
+
+[[route]]
+to = "LzTr"
+uploads = 20
+
+[[route]]
+to = "OPS"
+
+[[route]]
+to = "PxHD"
+profiles = "3 tracker profiles each 6 months old"
+
+[[route]]
+to = "RFX"
+
+[[route]]
+to = "SceneHD"
+age_days = 365

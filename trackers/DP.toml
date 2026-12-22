@@ -1,0 +1,30 @@
+name = "DarkPeers"
+updated = 2026-10-01
+routes_updated = 2026-08-01
+
+[[forum]]
+any = [
+  { class = "ExtremeUser" },
+  { class = "Hoarder" },
+]
+
+[[class]]
+name = "ExtremeUser"
+upload_gib = 20480
+ratio = 0.8
+seed_time_days = 60
+uploads = 15
+age_days = 120
+
+[[class]]
+name = "Hoarder"
+ratio = 0.8
+seed_size_gib = 16384
+seed_time_days = 90
+age_days = 120
+
+[[route]]
+to = "LUME"
+
+[[route]]
+to = "YS"

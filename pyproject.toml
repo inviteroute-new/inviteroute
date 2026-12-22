@@ -1,0 +1,5 @@
+[project]
+name = "inviteroute"
+version = "0"
+requires-python = ">=3.15"
+dependencies = ["jinja2>=3.1.6", "pydantic>=2.14"]

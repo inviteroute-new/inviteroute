@@ -1,0 +1,13 @@
+name = "PixelCove"
+updated = 2026-01-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 150
+ratio = 1.25
+uploads = 1
+age_days = 84
+notes = ["50 forum posts"]

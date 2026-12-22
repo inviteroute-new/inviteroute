@@ -1,0 +1,13 @@
+name = "Bit-HDTV"
+routes_updated = 2026-10-01
+
+[[route]]
+to = "PTer"
+class = "Elite"
+age_days = 180
+
+[[route]]
+to = "SpeedApp"
+
+[[route]]
+to = "YS"

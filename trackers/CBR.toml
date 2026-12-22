@@ -1,0 +1,29 @@
+name = "CapybaraBR"
+updated = 2026-02-01
+routes_updated = 2026-02-01
+
+[[forum]]
+class = "Arara"
+
+[[class]]
+name = "Arara"
+upload_gib = 1024
+ratio = 1.0
+age_days = 30
+
+[[route]]
+to = "DP"
+
+[[route]]
+to = "LST"
+age_days = 90
+
+[[route]]
+to = "LUME"
+age_days = 90
+
+[[route]]
+to = "OTW"
+
+[[route]]
+to = "YS"

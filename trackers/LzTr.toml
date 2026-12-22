@@ -1,0 +1,12 @@
+name = "LzTr"
+updated = 2026-01-01
+
+[[forum]]
+class = "Power User"
+
+[[class]]
+name = "Power User"
+upload_gib = 25
+ratio = 1.05
+uploads = 5
+age_days = 14
