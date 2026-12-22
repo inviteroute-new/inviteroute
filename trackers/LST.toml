@@ -1,5 +1,5 @@
 name = "LST"
-updated = 2026-03-01
+updated = 2026-12-22
 routes_updated = 2026-04-01
 
 [[forum]]
@@ -32,11 +32,35 @@ any = [
   { upload_gib = 51200 },
   { seed_size_gib = 20480 },
 ]
+ratio = 1.5
+seed_time_days = 90
 uploads = 15
+age_days = 365
 
 [[class]]
 name = "Ship"
 seed_size_gib = 20480
+ratio = 1.5
+seed_time_days = 90
+age_days = 365
+
+[[class]]
+name = "Cargo Ship"
+seed_size_gib = 51200
+ratio = 2.0
+seed_time_days = 180
+age_days = 730
+
+[[class]]
+name = "Cthulhu"
+any = [
+  { upload_gib = 102400 },
+  { seed_size_gib = 51200 },
+]
+ratio = 2.0
+seed_time_days = 180
+uploads = 20
+age_days = 730
 
 [[route]]
 to = "ATH"
