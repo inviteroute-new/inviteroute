@@ -12,12 +12,6 @@ OUT = os.path.join(ROOT, "_site")
 PAGES = ("index.html", "sheet.html")
 
 
-def first_of_month(d):
-    if d.day != 1:
-        raise ValueError("must be the 1st of a month, like 2026-12-01")
-    return d
-
-
 def unpunctuated(note):
     if note.endswith((".", "!", "?")):
         raise ValueError("should not end with punctuation")
@@ -26,7 +20,6 @@ def unpunctuated(note):
 
 Text = Annotated[str, pydantic.Field(min_length=1)]
 Note = Annotated[Text, pydantic.AfterValidator(unpunctuated)]
-Month = Annotated[datetime.date, pydantic.AfterValidator(first_of_month)]
 Amount = Annotated[float, pydantic.Field(gt=0)]
 Count = Annotated[int, pydantic.Field(gt=0)]
 
@@ -63,13 +56,13 @@ class Requirements(Limits):
 
 class UserClass(Limits):
     name: Text
-    updated: Month = None
+    updated: datetime.date = None
 
 
 class Route(Requirements):
     to: Text
     forum: Text | Literal[False] = None
-    updated: Month = None
+    updated: datetime.date = None
 
 
 class Join(Model):
@@ -82,8 +75,8 @@ class Tracker(Model):
     invite_routes: bool = None
     invite_forum: bool = None
     join: Join = None
-    updated: Month = None
-    routes_updated: Month = None
+    updated: datetime.date = None
+    routes_updated: datetime.date = None
     notes: list[Note] = None
     forum: list[Requirements] = []
     class_: list[UserClass] = pydantic.Field([], alias="class")
@@ -110,7 +103,7 @@ def fmt_days(days):
     options.append([(n, u) for n, u in ((y, "year"), (m, "month"), (d // 7, "week"), (d % 7, "day")) if n])
     if whole and whole % 30 == 0:
         options.append([(whole // 30, "month")])
-    if whole and whole % 7 == 0:
+    if whole and whole % 7 == 0 and (d or not y):
         options.append([(whole // 7, "week")])
     unit_size = dict(DAY_UNITS)
     best = min(options, key=lambda p: (len(p), -unit_size[p[0][1]] if p else 0, sum(n for n, _ in p)))
