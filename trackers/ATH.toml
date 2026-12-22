@@ -1,9 +1,12 @@
 name = "Aither"
-updated = 2026-01-01
+updated = 2026-12-22
 routes_updated = 2026-11-01
 
 [[forum]]
-class = "Prometheus"
+any = [
+  { class = "Prometheus" },
+  { class = "Epimetheus" },
+]
 
 [[class]]
 name = "Prometheus"
@@ -12,9 +15,9 @@ any = [
   { seed_size_gib = 10240 },
 ]
 ratio = 1.0
+age_days = 240
 seed_time_days = 45
 uploads = 5
-age_days = 240
 
 [[class]]
 name = "Oceanus"
@@ -23,10 +26,9 @@ any = [
   { seed_size_gib = 20480 },
 ]
 ratio = 1.5
+age_days = 365
 seed_time_days = 60
 uploads = 10
-age_days = 365
-updated = 2026-03-01
 
 [[class]]
 name = "Gigantes"
@@ -35,9 +37,9 @@ any = [
   { seed_size_gib = 40960 },
 ]
 ratio = 1.5
+age_days = 455
 seed_time_days = 90
 uploads = 15
-age_days = 450
 
 [[class]]
 name = "Titan"
@@ -46,9 +48,56 @@ any = [
   { seed_size_gib = 66560 },
 ]
 ratio = 2.0
+age_days = 730
 seed_time_days = 180
 uploads = 20
+
+[[class]]
+name = "Epimetheus"
+any = [
+  { upload_gib = 10240 },
+  { seed_size_gib = 10240 },
+]
+ratio = 1.0
+age_days = 240
+seed_time_days = 20
+uploads = 100
+notes = ["10 monthly uploads"]
+
+[[class]]
+name = "Iapetus"
+any = [
+  { upload_gib = 20480 },
+  { seed_size_gib = 15360 },
+]
+ratio = 1.5
+age_days = 365
+seed_time_days = 30
+uploads = 1000
+notes = ["15 monthly uploads"]
+
+[[class]]
+name = "Hesperides"
+any = [
+  { upload_gib = 51200 },
+  { seed_size_gib = 20480 },
+]
+ratio = 1.5
+age_days = 455
+seed_time_days = 60
+uploads = 2000
+notes = ["15 monthly uploads"]
+
+[[class]]
+name = "Uranus"
+any = [
+  { upload_gib = 102400 },
+  { seed_size_gib = 25600 },
+]
+ratio = 2.0
 age_days = 730
+seed_time_days = 90
+uploads = 5000
 
 [[route]]
 to = "ANT"
@@ -72,9 +121,9 @@ class = "Oceanus"
 to = "HDB"
 any = [
   { any = [
-  { class = "Iapetus" },
-  { class = "Gigantes" },
-], personal_uploads = 200 },
+    { class = "Iapetus" },
+    { class = "Gigantes" },
+  ], personal_uploads = 200 },
   { class = "Titan", uploads = 200 },
 ]
 
