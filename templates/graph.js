@@ -469,9 +469,7 @@ const pathfind = (ev) => {
 	const res = best ? best.res : { found: false };
 
 	if (!res.found) {
-		showTooltip(document.getElementById("pathfind"), "No path found.");
-
-		document.getElementById("pathdesc").innerHTML = "";
+		document.getElementById("pathdesc").innerHTML = "No path found.";
 		cy.batch(() => {
 			cy.elements().forEach(n => n.data("path", false));
 			roots.union(cy.$id(targetSelect.value)).forEach(n => n.data("path", true));
