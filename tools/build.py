@@ -242,6 +242,26 @@ def forum_wait(forum, classes):
     return w or 0, ok
 
 
+def requirements_text(req, classes, base, defs=None):
+    choices = []
+    if "any" in req and "min" not in req:
+        common = {k: v for k, v in req.items() if k != "any"}
+        base = max(base, wait_info(common, classes)[0] or 0)
+        for o in req["any"]:
+            w, known = wait_info(o, classes)
+            choices.append((not known, max(base, w or 0), o))
+    if len({w for _, w, _ in choices}) < 2:
+        return sentences(req, defs)
+    lines = [sentences(common, defs)] if common else []
+    lines.append("One of:")
+    for unknown, w, o in sorted(choices, key=lambda c: c[:2]):
+        text = " and ".join(t for _, t in atoms(o, defs))
+        if w and not unknown and o.get("age_days") != w:
+            text += f" ({fmt_days(w)})"
+        lines.append(text[0].upper() + text[1:])
+    return "<br>".join(lines)
+
+
 def check(where, t):
     try:
         Tracker.model_validate(t)
@@ -382,7 +402,7 @@ def route_forum(t, r):
     return 0 if forums else None
 
 
-def route_explained(t, r):
+def route_explained(t, r, base):
     classes = {c["name"]: c for c in t.get("class", [])}
     lines = ["No invite forum."] if t.get("invite_forum") is False else []
     i = route_forum(t, r)
@@ -393,7 +413,7 @@ def route_explained(t, r):
     defs = {n: class_list(classes[n]) for n in class_names(r) if n in classes and n not in shown and class_list(classes[n])}
     reqs = {k: v for k, v in r.items() if k in REQ_KEYS}
     if reqs:
-        lines.append(sentences(reqs, defs))
+        lines.append(requirements_text(reqs, classes, base, defs))
     return "<br>".join(lines)
 
 
@@ -477,7 +497,7 @@ def build(data):
             days = max(base, own or 0)
             unknown = not (base_known and own_known)
             reqs = {k: v for k, v in r.items() if k in REQ_KEYS}
-            text = sentences(reqs) if reqs else ""
+            text = requirements_text(reqs, classes, base) if reqs else ""
             if r.get("forum"):
                 note = f"Thread is in the {r['forum']} invite forum."
                 text = f"{text}<br>{note}" if text else note
@@ -490,7 +510,7 @@ def build(data):
             edge = {"source": abbr, "target": r["to"], "title": f"{abbr} \u2192 {r['to']} ({wait})", "info": text, "days": days}
             if type(r.get("updated")) is datetime.date:
                 edge["checked"] = checked(r["updated"])
-            explained = route_explained(t, r) or text
+            explained = route_explained(t, r, base) or text
             if explained != text:
                 edge["explained"] = explained
             if unknown:

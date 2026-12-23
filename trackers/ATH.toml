@@ -93,10 +93,8 @@ class = "Oceanus"
 [[route]]
 to = "HDB"
 any = [
-  { any = [
-    { class = "Iapetus" },
-    { class = "Gigantes" },
-  ], personal_uploads = 200 },
+  { class = "Iapetus", personal_uploads = 200 },
+  { class = "Gigantes", personal_uploads = 200 },
   { class = "Titan", uploads = 200 },
 ]
 
