@@ -66,7 +66,7 @@
 	@media (min-aspect-ratio: 8/5) {
 		#main {
 			margin: auto;
-			max-width: 50%;
+			max-width: max(50%, 1200px);
 		}
 	}
 	</style>
@@ -87,7 +87,7 @@
 {% for s in sections %}
 <tr><td colspan="4" id="{{ s.node.id }}">{{ s.node.name }} ({{ s.node.id }})<br>{{ s.node.info | safe }}</td></tr>
 {% for r in s.routes %}
-<tr><th scope="row">{{ r.source }}<span class="arrow">-&gt;</span>{% if r.target in ids %}<a href="#{{ r.target }}">{{ r.target }}</a>{% else %}{{ r.target }}{% endif %}</th><td>{{ wait(r) }}</td><td>{{ r.info | safe }}</td><td>{{ (r.checked or "") | replace(" ", "&nbsp;" | safe) }}</td></tr>
+<tr><th scope="row">{{ r.source }}<span class="arrow">-&gt;</span><a href="#{{ r.target }}">{{ r.target }}</a></th><td>{{ wait(r) }}</td><td>{{ r.info | safe }}</td><td>{{ (r.checked or "") | replace(" ", "&nbsp;" | safe) }}</td></tr>
 {% endfor %}
 <tr class="spacer"></tr>
 {% endfor %}

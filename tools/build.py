@@ -508,7 +508,7 @@ def sheet_sections(nodes, edges):
     for e in edges:
         out.setdefault(e["source"], []).append(e)
     shown = [n for n in nodes if n["id"] in out]
-    shown += [n for n in nodes if n["id"] not in out and n["info"] != "No additional information."]
+    shown += [n for n in nodes if n["id"] not in out]
     return [{"node": n, "routes": sorted(out.get(n["id"], []), key=lambda e: e["target"].lower())} for n in shown]
 
 
@@ -522,10 +522,9 @@ def render(nodes, edges):
     )
     env.policies["json.dumps_kwargs"] = {"ensure_ascii": False}
     sections = sheet_sections(nodes, edges)
-    ids = {s["node"]["id"] for s in sections}
     os.makedirs(OUT, exist_ok=True)
     for name in PAGES:
-        page = env.get_template(name).render(nodes=nodes, edges=edges, sections=sections, ids=ids)
+        page = env.get_template(name).render(nodes=nodes, edges=edges, sections=sections)
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             f.write(page)
         print(f"_site/{name} built")
