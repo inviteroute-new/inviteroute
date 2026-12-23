@@ -76,63 +76,6 @@ seed_time_days = 30
 uploads = 1000
 notes = ["15 monthly uploads"]
 
-[[class]]
-name = "Hesperides"
-any = [
-  { upload_gib = 51200 },
-  { seed_size_gib = 20480 },
-]
-ratio = 1.5
-age_days = 455
-seed_time_days = 60
-uploads = 2000
-notes = ["15 monthly uploads"]
-
-[[class]]
-name = "Uranus"
-any = [
-  { upload_gib = 102400 },
-  { seed_size_gib = 25600 },
-]
-ratio = 2.0
-age_days = 730
-seed_time_days = 90
-uploads = 5000
-
-[[class]]
-name = "Helios"
-any = [
-  { upload_gib = 5120 },
-  { seed_size_gib = 5120 },
-]
-ratio = 0.8
-age_days = 180
-seed_time_days = 20
-uploads = 1
-
-[[class]]
-name = "Eos"
-any = [
-  { upload_gib = 1024 },
-  { seed_size_gib = 1024 },
-]
-ratio = 0.8
-age_days = 180
-seed_time_days = 10
-uploads = 60
-notes = ["10 monthly uploads"]
-
-[[class]]
-name = "Harmonia"
-any = [
-  { upload_gib = 500 },
-  { seed_size_gib = 1024 },
-]
-ratio = 0.6
-age_days = 30
-seed_time_days = 0
-uploads = 0
-
 [[route]]
 to = "ANT"
 
@@ -141,10 +84,6 @@ to = "CRT"
 
 [[route]]
 to = "XB"
-any = [
-  { class = "Helios" },
-  { class = "Eos" },
-]
 age_days = 270
 
 [[route]]
@@ -197,4 +136,3 @@ seed_size_gib = 1024
 
 [[route]]
 to = "UNW"
-class = "Harmonia"

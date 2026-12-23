@@ -68,9 +68,6 @@ any = [
   { class = "Leviathan" },
   { class = "Ship" },
 ]
-ratio = 1.5
-seed_time_days = 90
-age_days = 365
 
 [[route]]
 to = "DP"
