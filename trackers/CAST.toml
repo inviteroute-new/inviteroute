@@ -1,1 +1,9 @@
 name = "Canal Street"
+updated = 2026-12-01
+
+[[forum]]
+class = "Call Back"
+
+[[class]]
+name = "Call Back"
+notes = ["400 Curtain Calls", "100000 bonus points"]
