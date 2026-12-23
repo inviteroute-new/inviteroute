@@ -1,5 +1,5 @@
 name = "Aither"
-updated = 2026-12-22
+updated = 2026-12-23
 routes_updated = 2026-11-01
 
 [[forum]]
@@ -98,6 +98,40 @@ ratio = 2.0
 age_days = 730
 seed_time_days = 90
 uploads = 5000
+
+[[class]]
+name = "Helios"
+any = [
+  { upload_gib = 5120 },
+  { seed_size_gib = 5120 },
+]
+ratio = 0.8
+age_days = 180
+seed_time_days = 20
+uploads = 1
+
+[[class]]
+name = "Eos"
+any = [
+  { upload_gib = 1024 },
+  { seed_size_gib = 1024 },
+]
+ratio = 0.8
+age_days = 180
+seed_time_days = 10
+uploads = 60
+notes = ["10 monthly uploads"]
+
+[[class]]
+name = "Harmonia"
+any = [
+  { upload_gib = 500 },
+  { seed_size_gib = 1024 },
+]
+ratio = 0.6
+age_days = 30
+seed_time_days = 0
+uploads = 0
 
 [[route]]
 to = "ANT"
