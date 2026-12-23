@@ -124,24 +124,16 @@ def fmt_ratio(r):
     return f"{r:.1f}" if r == round(r, 1) else f"{r:g}"
 
 
-def class_ref(name, defs):
-    if defs and name in defs:
-        return f"{name} user class ({defs.pop(name)})"
-    return f"{name} user class"
-
-
-def class_choice(alts, defs):
-    if defs and any(a["class"] in defs for a in alts):
-        return " or ".join(class_ref(a["class"], defs) for a in alts)
+def class_choice(alts):
     return " or ".join(a["class"] for a in alts) + " user class"
 
 
-def atoms(req, defs=None):
+def atoms(req):
     out = []
     if "profiles" in req:
         out.append((0, req["profiles"]))
     if "class" in req:
-        out.append((1, class_ref(req["class"], defs)))
+        out.append((1, f"{req['class']} user class"))
     if "upload_gib" in req:
         out.append((2, f"{fmt_size(req['upload_gib'])} upload"))
     if "download_gib" in req:
@@ -162,7 +154,7 @@ def atoms(req, defs=None):
     if "age_days" in req:
         out.append((6, f"{fmt_days(req['age_days'])} account age"))
     if "any" in req:
-        out.append(min_atom(req["any"], req["min"], defs) if "min" in req else any_atom(req["any"], defs))
+        out.append(min_atom(req["any"], req["min"]) if "min" in req else any_atom(req["any"]))
     for note in req.get("notes", []):
         out.append((7, note))
     out.sort(key=lambda a: a[0])
@@ -173,28 +165,28 @@ def only_class(req):
     return set(req) == {"class"}
 
 
-def min_atom(alts, n, defs=None):
-    texts = [" and ".join(t for _, t in atoms(a, defs)) for a in alts]
+def min_atom(alts, n):
+    texts = [" and ".join(t for _, t in atoms(a)) for a in alts]
     return 8, f"additionally {n} of: {', '.join(texts[:-1])}, or {texts[-1]}"
 
 
-def any_atom(alts, defs=None):
+def any_atom(alts):
     rank = min((a[0] for alt in alts for a in atoms(alt)), default=7)
     if all(only_class(a) for a in alts):
-        return rank, class_choice(alts, defs)
+        return rank, class_choice(alts)
     texts = []
     for alt in alts:
         rest = dict(alt)
         lead = []
         if "any" in alt and all(only_class(a) for a in alt["any"]):
-            lead = [class_choice(alt["any"], defs)]
+            lead = [class_choice(alt["any"])]
             del rest["any"]
-        texts.append(" and ".join(lead + [t for _, t in atoms(rest, defs)]))
+        texts.append(" and ".join(lead + [t for _, t in atoms(rest)]))
     return rank, ", or ".join(texts)
 
 
-def sentences(req, defs=None):
-    return " ".join(t[0].upper() + t[1:] + "." for _, t in atoms(req, defs))
+def sentences(req):
+    return " ".join(t[0].upper() + t[1:] + "." for _, t in atoms(req))
 
 
 def class_list(req):
@@ -242,7 +234,7 @@ def forum_wait(forum, classes):
     return w or 0, ok
 
 
-def requirements_text(req, classes, base, defs=None):
+def requirements_text(req, classes, base):
     choices = []
     if "any" in req and "min" not in req:
         common = {k: v for k, v in req.items() if k != "any"}
@@ -251,11 +243,11 @@ def requirements_text(req, classes, base, defs=None):
             w, known = wait_info(o, classes)
             choices.append((not known, max(base, w or 0), o))
     if len({w for _, w, _ in choices}) < 2:
-        return sentences(req, defs)
-    lines = [sentences(common, defs)] if common else []
+        return sentences(req)
+    lines = [sentences(common)] if common else []
     lines.append("One of:")
     for unknown, w, o in sorted(choices, key=lambda c: c[:2]):
-        text = " and ".join(t for _, t in atoms(o, defs))
+        text = " and ".join(t for _, t in atoms(o))
         if w and not unknown and o.get("age_days") != w:
             text += f" ({fmt_days(w)})"
         lines.append(text[0].upper() + text[1:])
@@ -410,10 +402,12 @@ def route_explained(t, r, base):
     if i is not None:
         text, shown = forum_text(t["forum"][i], i, classes)
         lines += text
-    defs = {n: class_list(classes[n]) for n in class_names(r) if n in classes and n not in shown and class_list(classes[n])}
     reqs = {k: v for k, v in r.items() if k in REQ_KEYS}
     if reqs:
-        lines.append(requirements_text(reqs, classes, base, defs))
+        lines.append(requirements_text(reqs, classes, base))
+    for n in dict.fromkeys(class_names(r)):
+        if n in classes and n not in shown and class_list(classes[n]):
+            lines.append(f"{n} user class: {class_list(classes[n])}.")
     return "<br>".join(lines)
 
 
