@@ -9,7 +9,7 @@ import pydantic
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
-PAGES = ("index.html", "sheet.html")
+PAGES = ("index.html", "sheet.html", "route.html")
 
 
 def unpunctuated(note):
@@ -501,7 +501,7 @@ def build(data):
                 wait = f"at least {fmt_days(days)}" if days else "unknown wait"
             else:
                 wait = fmt_days(days) or "0 days"
-            edge = {"source": abbr, "target": r["to"], "title": f"{abbr} \u2192 {r['to']} ({wait})", "info": text, "days": days}
+            edge = {"source": abbr, "target": r["to"], "title": f"{abbr} \u2192 {r['to']} ({wait})", "info": text, "days": days, "wait": wait}
             if type(r.get("updated")) is datetime.date:
                 edge["checked"] = checked(r["updated"])
             explained = route_explained(t, r, base) or text

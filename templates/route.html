@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="description" content="Find invite routes between private trackers." />
+	<meta name="robots" content="noindex">
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Route</title>
+	<style>
+{% include "route.css" %}
+	</style>
+</head>
+<body>
+	<div class="page">
+		<table class="page-links">
+			<tbody>
+				<tr style="padding:8px"><td colspan="4">
+					<a href="index.html">Interactive graph view</a><br>
+					<a href="sheet.html">Sheet view</a><br>
+					See the <a href="https://github.com/inviteroute-new/inviteroute">GitHub repository</a> for ways to contribute data.
+				</td></tr>
+			</tbody>
+		</table>
+
+		<main>
+			<div class="route-form">
+				<div class="route-controls">
+					<div class="tracker-fields">
+						<div class="field">
+							<label for="source-select">Source</label>
+							<select id="source-select">
+								<option value="">Any source tracker</option>
+							</select>
+						</div>
+						<button class="swap-button" id="swap" type="button" aria-label="Swap source and target" title="Swap source and target">↔</button>
+						<div class="field">
+							<label for="target-select">Target</label>
+							<select id="target-select">
+								<option value="">Any target tracker</option>
+							</select>
+						</div>
+					</div>
+					<button class="settings-toggle" id="settings-toggle" type="button" aria-label="Search settings" title="Search settings" aria-expanded="false" aria-controls="settings-panel">
+						<span aria-hidden="true">⚙</span>
+					</button>
+				</div>
+				<p class="form-hint">Leave one field empty to search from or to all trackers.</p>
+
+				<div class="settings-panel" id="settings-panel" hidden>
+					<fieldset class="search-options">
+						<legend>Search options</legend>
+						<label class="option-label" for="unknownwait">
+							<input type="checkbox" id="unknownwait" />
+							<span>Assume shortest unknown waits</span>
+						</label>
+						<label class="option-label" for="fewest">
+							<input type="checkbox" id="fewest" />
+							<span>Fewest trackers first</span>
+						</label>
+						<label class="option-label" for="showtrackerinfo">
+							<input type="checkbox" id="showtrackerinfo" />
+							<span>Explain classes and invite forums</span>
+						</label>
+						<div class="field max-hops-field">
+							<label for="max-hops">Maximum hops</label>
+							<select id="max-hops">
+{% for hops in range(1, 6) %}
+								<option value="{{ hops }}">{{ hops }}</option>
+{% endfor %}
+								<option value="{{ nodes | length }}" selected>No limit</option>
+							</select>
+						</div>
+					</fieldset>
+				</div>
+			</div>
+
+			<section class="results" id="results" aria-labelledby="results-title" tabindex="-1" hidden>
+				<div class="results-heading" id="route-summary" aria-live="polite">
+					<h2 class="results-summary" id="results-title"></h2>
+				</div>
+				<div class="route-results" id="route-results"></div>
+			</section>
+
+
+		</main>
+	</div>
+
+	<script>
+	window.inviteRouteTrackers = [
+{% for n in nodes %}
+		{id: {{ n.id | tojson }}, name: {{ n.name | tojson }}}{% if not loop.last %},{% endif %}
+{% endfor %}
+	];
+	window.inviteRouteRoutes = [
+{% for e in edges %}
+		{{ e | tojson }}{% if not loop.last %},{% endif %}
+{% endfor %}
+	];
+	</script>
+	<script>
+{% include "route.js" %}
+	</script>
+</body>
+</html>
